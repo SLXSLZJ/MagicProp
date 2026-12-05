@@ -1,0 +1,36 @@
+# ---- Gradle ----
+.gradle/
+build/
+.gradle-cache/
+
+# ---- 本地配置（含本机 SDK 路径，每台机器不同）----
+local.properties
+
+# ---- IDE ----
+.idea/
+*.iml
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ---- 签名密钥：绝不入库 ----
+*.jks
+*.keystore
+
+# ---- 构建产物 / 安装包 ----
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# ---- 日志与崩溃转储 ----
+*.log
+hs_err_pid*
+crashdumps/
+
+# ---- 系统杂项 ----
+.DS_Store
+Thumbs.db
+desktop.ini

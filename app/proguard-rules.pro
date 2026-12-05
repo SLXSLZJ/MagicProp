@@ -1,0 +1,8 @@
+-keep class org.vosk.** { *; }
+-keep class com.alphacephei.** { *; }
+-keep class com.sun.jna.** { *; }
+-keep class * implements com.sun.jna.** { *; }
+-dontwarn org.vosk.**
+-dontwarn com.sun.jna.**
+-dontwarn okhttp3.**
+-dontwarn okio.**

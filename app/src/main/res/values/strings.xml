@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">语镜</string>
+    <string name="channel_name">语音监听服务</string>
+    <string name="channel_description">持续后台语音识别服务</string>
+    <string name="notification_title">语镜运行中</string>
+    <string name="notification_text">正在监听麦克风…</string>
+    <string name="notification_triggered">预言已触发！</string>
+    <string name="action_stop">停止监听</string>
+</resources>
